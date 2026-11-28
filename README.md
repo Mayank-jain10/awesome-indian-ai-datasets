@@ -46,6 +46,7 @@ India has 22 official languages, 1.4 billion people, and some of the most unique
 | BBC Hindi News | 3,467 articles | Classification | [Link](https://github.com/NirantK/hindi2vec/releases) |
 | IIT Bombay Hindi-English Corpus | 1.49M pairs | Translation | [Link](http://www.cfilt.iitb.ac.in/iitb_parallel/) |
 | Hindi Sentiment Dataset | 5,417 reviews | Sentiment Analysis | [Link](https://github.com/saurabhmathur96/hindi-sentiment) |
+| Hindi–English Probability Minimal Pairs | 32 bilingual synthetic questions | Mathematical QA (conditional and joint probability) | [Link](https://huggingface.co/datasets/lmo0317/hindi-probability-minimal-pairs) |
 | HindiMC | - | Multiple Choice QA | [Link](https://github.com/AI4Bharat/indicnlp_catalog) |
 | MahaCorpus (Hindi subset) | 8.8M sentences | General NLP | [Link](https://github.com/l3cube-pune/MarathiNLP) |
 
