@@ -113,6 +113,7 @@ India has 22 official languages, 1.4 billion people, and some of the most unique
 | MedQA USMLE (Indian variant) | Medical QA | QA | [Link](https://github.com/jind11/MedQA) |
 | Indian Skin Disease Dataset | Skin condition images | Diagnosis | [Link](https://www.kaggle.com/datasets/shubhamgoel27/dermnet) |
 | Chest X-Ray India | X-ray images | TB/Pneumonia detection | [Link](https://www.kaggle.com/datasets/tawsifurrahman/tuberculosis-tb-chest-xray-dataset) |
+| CDSCO SEC Clinical-Trial Decisions | ~1,100 CDSCO Subject Expert Committee clinical-trial decisions (2025), labelled by outcome & objection type, each linked to its source minute | Classification / NLP | [Link](https://github.com/Blackbird2Raven/cdsco-sec-objections) |
 
 ---
 
