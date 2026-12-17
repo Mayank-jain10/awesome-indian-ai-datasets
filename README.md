@@ -23,6 +23,7 @@ India has 22 official languages, 1.4 billion people, and some of the most unique
 - [💰 Finance & Economy](#-finance--economy)
 - [🗺️ Geospatial](#️-geospatial)
 - [📰 News & Media](#-news--media)
+- [🏏 Sports](#-sports)
 - [🤝 Contributing](#-contributing)
 
 ---
@@ -159,6 +160,13 @@ India has 22 official languages, 1.4 billion people, and some of the most unique
 | Fake News Hindi | Hindi fake news corpus | Detection | [Link](https://www.kaggle.com/datasets/saurabhshahane/fake-news-classification) |
 | HASOC Dataset | Hate speech in Hindi + English | Classification | [Link](https://hasocfire.github.io/hasoc/2021/index.html) |
 | IIIT Hyderabad News | Telugu/Hindi news | NLP | [Link](http://cvit.iiit.ac.in/) |
+
+---
+## 🏏 Sports
+
+| Dataset | Description | Task | Link |
+|--------|-------------|------|------|
+| IPL Auction Dataset 2018-2027 | Every IPL cricket contract 2018-2027 beside the season's batting and bowling (2,237 player-seasons), plus every team's bids in the 2026 and 2027 auctions (1,944 bids); CC BY 4.0 | Price prediction, sports analytics | [Link](https://github.com/iplt20players/ipl-auction-dataset) |
 
 ---
 
